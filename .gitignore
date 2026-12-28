@@ -1,0 +1,17 @@
+# JetBrains IDE files
+.idea/
+*.iml
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Editor and temp files
+*.swp
+*~
+*.tmp
+*.bak
